@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette de couleurs moderne -->
+    <color name="bg_primary">#F8F9FA</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="accent">#007BFF</color>
+    <color name="accent_tint">#E7F1FF</color>
+    <color name="bottom_nav_color">#495057</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="red">#DC3545</color>
+</resources>

@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\fragment_image_viewer.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\fragment_image_viewer.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\fragment_albums.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\fragment_albums.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\item_image_pager.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\item_image_pager.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\fragment_album_detail.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\fragment_album_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\fragment_settings.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\fragment_gallery.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\fragment_gallery.xml"
+    },
+    {
+        "merged": "com.example.mediagallery.app-mergeDebugResources-3:/layout/fragment_favorites.xml",
+        "source": "com.example.mediagallery.app-main-6:/layout/fragment_favorites.xml"
+    },
+    {
+        "merged": "com.example.mediagallery.app-mergeDebugResources-3:/layout/fragment_albums.xml",
+        "source": "com.example.mediagallery.app-main-6:/layout/fragment_albums.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\item_media_grid.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\item_media_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\fragment_video_player.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\fragment_video_player.xml"
+    },
+    {
+        "merged": "com.example.mediagallery.app-mergeDebugResources-3:/layout/fragment_gallery.xml",
+        "source": "com.example.mediagallery.app-main-6:/layout/fragment_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\item_album.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\item_album.xml"
+    },
+    {
+        "merged": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-mergeDebugResources-3:\\layout\\fragment_favorites.xml",
+        "source": "C:\\Users\\hmbegham\\.gradle\\daemon\\8.4\\com.example.mediagallery.app-main-6:\\layout\\fragment_favorites.xml"
+    },
+    {
+        "merged": "com.example.mediagallery.app-mergeDebugResources-3:/layout/fragment_settings.xml",
+        "source": "com.example.mediagallery.app-main-6:/layout/fragment_settings.xml"
+    }
+]

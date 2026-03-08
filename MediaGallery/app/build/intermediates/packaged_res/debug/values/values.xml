@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#007BFF</color>
+    <color name="accent_tint">#E7F1FF</color>
+    <color name="bg_primary">#F8F9FA</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="bottom_nav_color">#495057</color>
+    <color name="red">#DC3545</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="white">#FFFFFF</color>
+    <string name="album_count">%d éléments</string>
+    <string name="app_name">Media Gallery</string>
+    <string name="confirm_delete">Voulez-vous supprimer ce média ?</string>
+    <string name="no_media">Aucun média trouvé.</string>
+    <style name="Theme.MediaGallery" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/bg_surface</item>
+    </style>
+    <style name="Widget.Material3.Chip.Filter" parent="Widget.Material3.Chip.Filter.Elevated">
+        <item name="chipBackgroundColor">@color/bg_surface</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="chipIconTint">@color/accent</item>
+    </style>
+</resources>
